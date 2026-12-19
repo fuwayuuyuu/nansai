@@ -11,7 +11,7 @@ import html
 TODAY = date.today()
 SITE = "なんさい？早見表"
 BASE = "https://fuwayuuyuu.github.io/nansai"
-OUT = Path(__file__).resolve().parent / "site"
+OUT = Path(__file__).resolve().parent / "docs"
 
 YEAR_MIN, YEAR_MAX = 1920, 2026
 FY_NOW = TODAY.year  # 12月なので年度=年
