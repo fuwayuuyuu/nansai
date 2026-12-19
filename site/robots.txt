@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fuwayuuyuu.github.io/nansai/sitemap.xml
